@@ -2,6 +2,12 @@
 
 A lightweight Telegram bot built with **grammY** and **TypeScript** that greets users by name using a reply keyboard. Built as a clean, portfolio-ready starter project.
 
+**Try it live:** [@Al_greeting_bot](https://t.me/Al_greeting_bot)
+
+## 📸 Demo
+
+![Bot demo](./assets/demo.png)
+
 ---
 
 ## ✨ Features
@@ -11,6 +17,7 @@ A lightweight Telegram bot built with **grammY** and **TypeScript** that greets 
 - Falls back gracefully to "friend" if no name is available
 - Hot-reload development with `tsx watch`
 - Strict TypeScript — no `any`, no shortcuts
+
 
 ---
 
